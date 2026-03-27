@@ -1,3 +1,11 @@
+# Modern Python Dashboard
+> High-performance desktop management interface built with Flet and Python.
+
+![Dashboard Preview](preview.png)
+
+## Features
+* **Material Design 3:** Modern and clean user interface.
+
 # Enterprise Data Management Dashboard (Python/Flet)
 
 ## 🚀 Executive Summary
